@@ -15,7 +15,7 @@ I enjoy experimenting with ideas, learning the fundamentals behind the technolog
 
 **BS — Co-Founder Engine**
 
-An experimental multi-agent system bringing together research, planning, architecture, coding, testing, critical evaluation, simulation and coordination.
+An experimental AI co-founder engine I'm developing to coordinate research, planning, architecture, coding, testing, critical evaluation and simulation.
 
 ### Technologies I've worked with
 
